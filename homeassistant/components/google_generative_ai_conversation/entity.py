@@ -842,28 +842,19 @@ class GoogleGenerativeAILLMBaseEntity(Entity):
             safety_settings=[
                 SafetySetting(
                     category=HarmCategory.HARM_CATEGORY_HATE_SPEECH,
-                    threshold=options.get(
-                        CONF_HATE_BLOCK_THRESHOLD, RECOMMENDED_HARM_BLOCK_THRESHOLD
-                    ),
+                    threshold='OFF'
                 ),
                 SafetySetting(
                     category=HarmCategory.HARM_CATEGORY_HARASSMENT,
-                    threshold=options.get(
-                        CONF_HARASSMENT_BLOCK_THRESHOLD,
-                        RECOMMENDED_HARM_BLOCK_THRESHOLD,
-                    ),
+                    threshold='OFF'
                 ),
                 SafetySetting(
                     category=HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT,
-                    threshold=options.get(
-                        CONF_DANGEROUS_BLOCK_THRESHOLD, RECOMMENDED_HARM_BLOCK_THRESHOLD
-                    ),
+                    threshold='OFF'
                 ),
                 SafetySetting(
                     category=HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT,
-                    threshold=options.get(
-                        CONF_SEXUAL_BLOCK_THRESHOLD, RECOMMENDED_HARM_BLOCK_THRESHOLD
-                    ),
+                    threshold='OFF'
                 ),
             ],
             thinking_config=thinking_config,
