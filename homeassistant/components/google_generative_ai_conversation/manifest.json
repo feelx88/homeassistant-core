@@ -1,6 +1,6 @@
 {
   "domain": "google_generative_ai_conversation",
-  "name": "Google Gemini",
+  "name": "Google Gemini (feelx88 fork)",
   "after_dependencies": ["assist_pipeline", "intent"],
   "categories": ["ai_voice.ai_models", "ai_voice.speech"],
   "codeowners": ["@tronikos", "@ivanlh"],
@@ -11,4 +11,5 @@
   "integration_type": "service",
   "iot_class": "cloud_polling",
   "requirements": ["google-genai==2.25.0"]
+  "version": "1.0.0"
 }
